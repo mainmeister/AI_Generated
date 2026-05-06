@@ -1,0 +1,55 @@
+/* Custom Styles for Cozy Haven B&B */
+
+:root {
+    --primary-color: #5a7d7c;
+    --secondary-color: #a4b494;
+    --accent-color: #f4f1de;
+    --text-dark: #333;
+}
+
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    color: var(--text-dark);
+}
+
+.hero-section {
+    background: linear-gradient(rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.5)), 
+                url('https://images.unsplash.com/photo-1542314831-068cd1dbfeeb?auto=format&fit=crop&w=1920&q=80');
+    background-size: cover;
+    background-position: center;
+    height: 80vh;
+    min-height: 400px;
+}
+
+.btn-primary {
+    background-color: var(--primary-color);
+    border-color: var(--primary-color);
+}
+
+.btn-primary:hover {
+    background-color: #4a6766;
+    border-color: #4a6766;
+}
+
+.text-primary {
+    color: var(--primary-color) !important;
+}
+
+.navbar-brand {
+    font-weight: bold;
+    color: var(--primary-color) !important;
+}
+
+section {
+    scroll-margin-top: 70px;
+}
+
+.card-img-top {
+    height: 250px;
+    object-fit: cover;
+}
+
+#bookingForm .btn-primary {
+    padding: 12px;
+    font-size: 1.1rem;
+}
